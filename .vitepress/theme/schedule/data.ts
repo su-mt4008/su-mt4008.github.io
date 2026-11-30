@@ -39,17 +39,21 @@ const presentationsWhen = () => {
   return p.date ? { at: at(p.date, p.start), end: at(p.date, p.end) } : { tbd: p.note }
 }
 
-export const schedule: Schedule = {
-  provisional: config.provisional,
-  weeks: topics.map((t, i) => ({ n: i + 1, start: config.weekStarts[i], link: `/lectures/week-${i + 1}`, ...t })),
-  assignments: config.assignments.map((a, i) => ({
+// An assignment marked `ready: false` gets no link, so it is listed but not opened.
+export const toAssignments = (list: typeof config.assignments): Schedule['assignments'] =>
+  list.map((a, i) => ({
     id: `HW${i + 1}`,
     name: assignmentNames[i],
     link: a.ready ? `/homework/${i + 1}` : undefined,
     due: at(a.due, '23:59'),
     peerDue: at(a.peerReview, '23:59'),
     finalDue: at(a.final, '23:59'),
-  })),
+  }))
+
+export const schedule: Schedule = {
+  provisional: config.provisional,
+  weeks: topics.map((t, i) => ({ n: i + 1, start: config.weekStarts[i], link: `/lectures/week-${i + 1}`, ...t })),
+  assignments: toAssignments(config.assignments),
   sessions: config.sessionDates.map(session),
   events: [
     { kind: 'proposal', at: at(config.proposal.due, config.proposal.time), title: 'Project proposal', link: '/project#proposal', blurb: 'Your group, scope and target grade, handed in on Moodle.' },
