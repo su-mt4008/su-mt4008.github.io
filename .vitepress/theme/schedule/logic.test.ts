@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest'
-import { schedule } from './data'
+import config from '../../../course.config'
+import { schedule, toAssignments } from './data'
 import { formatEventWhen, formatWhen, getCurrentWeek, getNextUp, getPhase } from './logic'
 
 // Run in UTC so a formatter that falls back to the runtime zone fails.
@@ -133,18 +134,26 @@ describe('formatWhen', () => {
 })
 
 describe('assignments that are not ready', () => {
+  // All assignments are published now, so these tests mark HW5 as not ready.
+  const withHw5NotReady = {
+    ...schedule,
+    assignments: toAssignments(config.assignments.map((a, i) => (i === 4 ? { ...a, ready: false } : a))),
+  }
   it('link only the ready ones', () => {
-    const link = (id: string) => schedule.assignments.find((a) => a.id === id)!.link
-    expect(link('HW1')).toBe('/homework/1')
-    expect(link('HW2')).toBe('/homework/2')
-    expect(link('HW3')).toBe('/homework/3')
+    const link = (id: string) => withHw5NotReady.assignments.find((a) => a.id === id)!.link
     expect(link('HW4')).toBe('/homework/4')
     expect(link('HW5')).toBeUndefined()
   })
   it('appear in Next up without a link', () => {
-    const items = getNextUp(at('2026-12-05T12:00'), schedule, 10)
+    const items = getNextUp(at('2026-12-05T12:00'), withHw5NotReady, 10)
     const hw5 = items.find((i) => i.label === 'HW5 hand-in')!
     expect(hw5).toBeDefined()
     expect(hw5.link).toBeUndefined()
+  })
+})
+
+describe('published assignments', () => {
+  it('all link to their page', () => {
+    expect(schedule.assignments.map((a) => a.link)).toEqual([1, 2, 3, 4, 5].map((n) => `/homework/${n}`))
   })
 })
