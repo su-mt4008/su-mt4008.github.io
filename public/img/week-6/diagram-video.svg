@@ -1,0 +1,72 @@
+<svg class="fd" viewBox="0 0 1180 360" role="img" xmlns="http://www.w3.org/2000/svg">
+<title>From video to a table: code extracts the sound and stills; speech-to-text makes a transcript with timestamps; code splits it; the LLM fills in a form for each part</title>
+<style>
+.fd text{font-family:var(--font-sans,'IBM Plex Sans',system-ui,sans-serif);fill:var(--c-text,#222);font-size:15px}
+.fd .muted{fill:var(--c-muted,#777);font-size:13px}
+.fd .lg{font-size:19px;font-weight:600}
+.fd .head{fill:var(--c-muted,#777);font-size:12px;font-weight:600;letter-spacing:.07em}
+.fd .mono{font-family:var(--vp-font-family-mono,ui-monospace,monospace);font-size:13px}
+.fd text.hot,.fd .hot text{fill:var(--c-accent,#d6453d)}
+.fd .box{fill:var(--c-tint,#f4f4f4);stroke:var(--c-line,#ddd);stroke-width:1.5}
+.fd .box.hot{stroke:var(--c-accent,#d6453d);stroke-width:2}
+.fd .box.solid{fill:var(--c-text,#222);stroke:none}
+.fd .box.open{fill:none;stroke-dasharray:5 5}
+.fd .solid-text{fill:var(--c-bg,#fff)}
+.fd .edge{stroke:var(--c-faint,#bbb);stroke-width:2;fill:none}
+.fd .edge.hot{stroke:var(--c-accent,#d6453d)}
+.fd .edge.dashed{stroke-dasharray:6 5;stroke:var(--c-muted,#888);stroke-width:1.6}
+.fd .tip{fill:var(--c-faint,#bbb)}
+.fd .tip.hot{fill:var(--c-accent,#d6453d)}
+.fd .bar{fill:var(--c-faint,#bbb)}
+.fd .bar.hot{fill:var(--c-accent,#d6453d)}
+</style>
+<text class="head" x="10" y="22" text-anchor="start">CODE</text>
+<text class="head" x="250" y="22" text-anchor="start">SPEECH TO TEXT</text>
+<text class="head" x="500" y="22" text-anchor="start">CODE</text>
+<text class="head hot" x="740" y="22" text-anchor="start">LLM</text>
+<rect class="box " x="10" y="40" width="190" height="120" rx="6"/>
+<text class="lg" x="105" y="85" text-anchor="middle">Video</text>
+<text class="muted" x="105" y="105" text-anchor="middle">plants.webm</text>
+<text class="muted" x="105" y="125" text-anchor="middle">5 minutes</text>
+<rect class="box " x="250" y="40" width="200" height="120" rx="6"/>
+<text class="lg" x="350" y="85" text-anchor="middle">Transcript</text>
+<text class="muted" x="350" y="105" text-anchor="middle">Whisper, on your laptop</text>
+<text class="muted" x="350" y="125" text-anchor="middle">or through an API</text>
+<rect class="box " x="500" y="40" width="190" height="120" rx="6"/>
+<text class="lg" x="595" y="85" text-anchor="middle">Segments</text>
+<text class="muted" x="595" y="105" text-anchor="middle">with start and end</text>
+<text class="muted" x="595" y="125" text-anchor="middle">times; cleaned</text>
+<rect class="box hot" x="740" y="40" width="200" height="120" rx="6"/>
+<text class="lg hot" x="840" y="85" text-anchor="middle">Fill in the form</text>
+<text class="muted" x="840" y="105" text-anchor="middle">one request</text>
+<text class="muted" x="840" y="125" text-anchor="middle">per part</text>
+<rect class="box solid" x="990" y="40" width="180" height="120" rx="6"/>
+<text class="solid-text" x="1080" y="85" text-anchor="middle">One table</text>
+<text class="solid-text" x="1080" y="105" text-anchor="middle">a row per thing</text>
+<text class="solid-text" x="1080" y="125" text-anchor="middle">said, with times</text>
+<path class="edge" d="M200,100 L241.0,100.0"/>
+<path class="tip" d="M250.0,100.0 L239.0,94.0 L239.0,106.0 Z"/>
+<path class="edge" d="M450,100 L491.0,100.0"/>
+<path class="tip" d="M500.0,100.0 L489.0,94.0 L489.0,106.0 Z"/>
+<path class="edge hot" d="M690,100 L731.0,100.0"/>
+<path class="tip hot" d="M740.0,100.0 L729.0,94.0 L729.0,106.0 Z"/>
+<path class="edge" d="M940,100 L981.0,100.0"/>
+<path class="tip" d="M990.0,100.0 L979.0,94.0 L979.0,106.0 Z"/>
+<rect class="box " x="250" y="210" width="200" height="110" rx="6"/>
+<text class="lg" x="350" y="250" text-anchor="middle">Stills</text>
+<text class="muted" x="350" y="270" text-anchor="middle">one frame every</text>
+<text class="muted" x="350" y="290" text-anchor="middle">few seconds</text>
+<rect class="box " x="500" y="210" width="190" height="110" rx="6"/>
+<text class="lg" x="595" y="250" text-anchor="middle">Text on screen</text>
+<text class="muted" x="595" y="270" text-anchor="middle">names, numbers:</text>
+<text class="muted" x="595" y="290" text-anchor="middle">OCR first</text>
+<path class="edge" d="M105,160 L105,265 L241.0,265.0"/>
+<path class="tip" d="M250.0,265.0 L239.0,259.0 L239.0,271.0 Z"/>
+<path class="edge" d="M450,265 L491.0,265.0"/>
+<path class="tip" d="M500.0,265.0 L489.0,259.0 L489.0,271.0 Z"/>
+<path class="edge dashed" d="M690,265 L840,265 L840.0,169.0"/>
+<path class="tip" d="M840.0,160.0 L834.0,171.0 L846.0,171.0 Z"/>
+<text class="muted" x="850" y="250" text-anchor="start">only what OCR can&#x27;t read</text>
+<text class="muted" x="850" y="270" text-anchor="start">goes to an LLM that reads images</text>
+<text class="muted" x="10" y="350" text-anchor="start">Speech-to-text is a model too: it mishears names and numbers, so its output is data to check, like the LLM&#x27;s.</text>
+</svg>

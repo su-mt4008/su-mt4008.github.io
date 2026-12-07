@@ -1,0 +1,55 @@
+<svg class="fd" viewBox="0 0 1180 300" role="img" xmlns="http://www.w3.org/2000/svg">
+<title>Run the LLM once, in a script, and save every response; the report only reads the saved table and never calls the model</title>
+<style>
+.fd text{font-family:var(--font-sans,'IBM Plex Sans',system-ui,sans-serif);fill:var(--c-text,#222);font-size:15px}
+.fd .muted{fill:var(--c-muted,#777);font-size:13px}
+.fd .lg{font-size:19px;font-weight:600}
+.fd .head{fill:var(--c-muted,#777);font-size:12px;font-weight:600;letter-spacing:.07em}
+.fd .mono{font-family:var(--vp-font-family-mono,ui-monospace,monospace);font-size:13px}
+.fd text.hot,.fd .hot text{fill:var(--c-accent,#d6453d)}
+.fd .box{fill:var(--c-tint,#f4f4f4);stroke:var(--c-line,#ddd);stroke-width:1.5}
+.fd .box.hot{stroke:var(--c-accent,#d6453d);stroke-width:2}
+.fd .box.solid{fill:var(--c-text,#222);stroke:none}
+.fd .box.open{fill:none;stroke-dasharray:5 5}
+.fd .solid-text{fill:var(--c-bg,#fff)}
+.fd .edge{stroke:var(--c-faint,#bbb);stroke-width:2;fill:none}
+.fd .edge.hot{stroke:var(--c-accent,#d6453d)}
+.fd .edge.dashed{stroke-dasharray:6 5;stroke:var(--c-muted,#888);stroke-width:1.6}
+.fd .tip{fill:var(--c-faint,#bbb)}
+.fd .tip.hot{fill:var(--c-accent,#d6453d)}
+.fd .bar{fill:var(--c-faint,#bbb)}
+.fd .bar.hot{fill:var(--c-accent,#d6453d)}
+</style>
+<text class="head hot" x="10" y="22" text-anchor="start">ONCE, BY YOU: scripts/extract.py</text>
+<text class="head" x="10" y="196" text-anchor="start">EVERY RENDER, ALSO ON GITHUB: report.qmd</text>
+<rect class="box " x="10" y="40" width="210" height="100" rx="6"/>
+<text class="lg" x="115" y="75" text-anchor="middle">books.csv</text>
+<text class="muted" x="115" y="95" text-anchor="middle">+ prompts/books.txt</text>
+<text class="muted" x="115" y="115" text-anchor="middle">+ the schema</text>
+<rect class="box hot" x="290" y="40" width="200" height="100" rx="6"/>
+<text class="lg hot" x="390" y="75" text-anchor="middle">The LLM</text>
+<text class="muted" x="390" y="95" text-anchor="middle">one request</text>
+<text class="muted" x="390" y="115" text-anchor="middle">per book</text>
+<rect class="box " x="560" y="40" width="270" height="100" rx="6"/>
+<text class="lg" x="695" y="75" text-anchor="middle">data/raw/llm/*.json</text>
+<text class="muted" x="695" y="95" text-anchor="middle">every response,</text>
+<text class="muted" x="695" y="115" text-anchor="middle">exactly as received</text>
+<rect class="box " x="900" y="40" width="270" height="100" rx="6"/>
+<text class="lg" x="1035" y="75" text-anchor="middle">data/llm-labels.csv</text>
+<text class="muted" x="1035" y="95" text-anchor="middle">one row per book,</text>
+<text class="muted" x="1035" y="115" text-anchor="middle">built from the files</text>
+<path class="edge" d="M220,90 L281.0,90.0"/>
+<path class="tip" d="M290.0,90.0 L279.0,84.0 L279.0,96.0 Z"/>
+<path class="edge hot" d="M490,90 L551.0,90.0"/>
+<path class="tip hot" d="M560.0,90.0 L549.0,84.0 L549.0,96.0 Z"/>
+<path class="edge" d="M830,90 L891.0,90.0"/>
+<path class="tip" d="M900.0,90.0 L889.0,84.0 L889.0,96.0 Z"/>
+<rect class="box " x="560" y="214" width="270" height="76" rx="6"/>
+<text class="lg" x="695" y="247" text-anchor="middle">report.qmd</text>
+<text class="muted" x="695" y="267" text-anchor="middle">tables, figures, text</text>
+<path class="edge" d="M1035,140 L1035,252 L839.0,252.0"/>
+<path class="tip" d="M830.0,252.0 L841.0,258.0 L841.0,246.0 Z"/>
+<text class="muted" x="1045" y="200" text-anchor="start">reads</text>
+<line class="edge dashed" x1="10" y1="170" x2="520" y2="170"/>
+<text class="muted" x="10" y="270" text-anchor="start">No key, no LLM, no internet: the same numbers every render.</text>
+</svg>

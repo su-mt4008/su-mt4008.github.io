@@ -1,0 +1,39 @@
+{
+  "type": "object",
+  "properties": {
+    "fiction": {
+      "type": "boolean"
+    },
+    "audience": {
+      "type": "string",
+      "enum": [
+        "children",
+        "young adult",
+        "adult",
+        "unclear"
+      ]
+    },
+    "place": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "period": {
+      "type": "string",
+      "enum": [
+        "past",
+        "present",
+        "future",
+        "unclear"
+      ]
+    }
+  },
+  "required": [
+    "fiction",
+    "audience",
+    "place",
+    "period"
+  ],
+  "additionalProperties": false
+}

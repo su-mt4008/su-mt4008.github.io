@@ -1,0 +1,364 @@
+{
+ "video": "Space Station Live - Cultivating Plant Growth in Space (NASA, 2015, public domain)",
+ "source": "https://commons.wikimedia.org/wiki/File:Space_Station_Live_-_Cultivating_Plant_Growth_in_Space.webm",
+ "whisper_model": "small",
+ "language": "en",
+ "duration": 308.8,
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 10.7,
+   "text": "As we prepare to travel farther into deep space, it's vital that crews can grow their own food"
+  },
+  {
+   "start": 10.7,
+   "end": 14.6,
+   "text": "and vegetation, much like depicted in the movie The Martian."
+  },
+  {
+   "start": 14.6,
+   "end": 19.0,
+   "text": "Lori Megs at NASA's Marshall Space Flight Center had spoke with some investigators"
+  },
+  {
+   "start": 19.0,
+   "end": 23.8,
+   "text": "who have learned a great deal about that with the Space Station's advanced plant experiment,"
+  },
+  {
+   "start": 23.8,
+   "end": 26.4,
+   "text": "which could help us on that journey to Mars."
+  },
+  {
+   "start": 26.4,
+   "end": 31.8,
+   "text": "Fundamentally, we're really interested in what are the adaptive processes when we take"
+  },
+  {
+   "start": 31.8,
+   "end": 38.6,
+   "text": "you or a plant or an animal off from the surface of the earth and put it in a place where no"
+  },
+  {
+   "start": 38.6,
+   "end": 42.3,
+   "text": "terrestrial organism has ever been before."
+  },
+  {
+   "start": 42.3,
+   "end": 47.8,
+   "text": "The APEX series of experiments actually started out in one facility called the Advanced"
+  },
+  {
+   "start": 47.8,
+   "end": 50.4,
+   "text": "Biological Research System."
+  },
+  {
+   "start": 50.4,
+   "end": 57.4,
+   "text": "Currently APEX is running in something called the VPS, the vegetable production system, also"
+  },
+  {
+   "start": 57.4,
+   "end": 60.4,
+   "text": "called VEGY on orbit."
+  },
+  {
+   "start": 60.4,
+   "end": 67.6,
+   "text": "So it is not a series of experiments, nor has ours been a dedicated facility experiment,"
+  },
+  {
+   "start": 67.6,
+   "end": 71.5,
+   "text": "rather it's a concept."
+  },
+  {
+   "start": 71.5,
+   "end": 77.3,
+   "text": "And on the International Space Station, in addition to using sort of the growth facility,"
+  },
+  {
+   "start": 77.3,
+   "end": 84.0,
+   "text": "we also use other facilities such as the light microscopy module to look at our biology, to"
+  },
+  {
+   "start": 84.0,
+   "end": 91.2,
+   "text": "look at our plants as they are living and adapting to and customizing to living in space."
+  },
+  {
+   "start": 91.2,
+   "end": 93.0,
+   "text": "So we send seedlings?"
+  },
+  {
+   "start": 93.0,
+   "end": 100.5,
+   "text": "Yeah, we've done it a couple of ways, but the easiest way, the most effective way to"
+  },
+  {
+   "start": 100.5,
+   "end": 106.4,
+   "text": "do plant growth on the International Space Station is quite naturally to send seeds."
+  },
+  {
+   "start": 106.4,
+   "end": 111.5,
+   "text": "Seeds are the dormant life storage form of plants."
+  },
+  {
+   "start": 111.5,
+   "end": 112.5,
+   "text": "Seeds are remarkable."
+  },
+  {
+   "start": 112.5,
+   "end": 118.8,
+   "text": "You can freeze them, you can put them in the dark, you can put them away in a refrigerator"
+  },
+  {
+   "start": 118.8,
+   "end": 122.8,
+   "text": "for a while and when you need them to start growing, you bring them out, you warm them"
+  },
+  {
+   "start": 122.8,
+   "end": 127.0,
+   "text": "up, you turn on the lights and plants will start growing."
+  },
+  {
+   "start": 127.0,
+   "end": 134.0,
+   "text": "So we talked about why we send seeds to space and why we study plant growth,"
+  },
+  {
+   "start": 134.0,
+   "end": 135.1,
+   "text": "but what have we learned?"
+  },
+  {
+   "start": 135.6,
+   "end": 137.3,
+   "text": "Well, we learned a lot of things."
+  },
+  {
+   "start": 137.3,
+   "end": 142.5,
+   "text": "One of the things that we found is when we use these dormant plants, the seeds, and we"
+  },
+  {
+   "start": 142.5,
+   "end": 148.4,
+   "text": "send them to the space station, they have not yet had any influence in how they grow"
+  },
+  {
+   "start": 148.4,
+   "end": 152.6,
+   "text": "and how they respond to their environment until they get germinated on the space station."
+  },
+  {
+   "start": 152.6,
+   "end": 158.8,
+   "text": "And so what we found is that they respond in ways that are totally unexpected from"
+  },
+  {
+   "start": 158.8,
+   "end": 160.7,
+   "text": "what we anticipated from on Earth."
+  },
+  {
+   "start": 160.7,
+   "end": 164.5,
+   "text": "We think about, for instance, one of the first things we thought that when you"
+  },
+  {
+   "start": 164.5,
+   "end": 167.2,
+   "text": "don't have any gravity, the roots are going to grow in all sorts of different"
+  },
+  {
+   "start": 167.2,
+   "end": 169.2,
+   "text": "directions, but in fact that they don't."
+  },
+  {
+   "start": 169.2,
+   "end": 172.7,
+   "text": "And so one of the things that we found is that on the space station, when you"
+  },
+  {
+   "start": 172.7,
+   "end": 176.9,
+   "text": "don't have any gravity to act as your primary cue for which way you grow as a"
+  },
+  {
+   "start": 176.9,
+   "end": 179.8,
+   "text": "root, you use light as an alternative."
+  },
+  {
+   "start": 179.8,
+   "end": 182.6,
+   "text": "But how you use light is very important."
+  },
+  {
+   "start": 182.6,
+   "end": 186.4,
+   "text": "We find that if you have this nice gradient of light where the plant can"
+  },
+  {
+   "start": 186.4,
+   "end": 189.8,
+   "text": "use this as a, it's higher here, it's lower here, they know to grow in"
+  },
+  {
+   "start": 189.8,
+   "end": 192.1,
+   "text": "this direction, that works."
+  },
+  {
+   "start": 192.1,
+   "end": 195.8,
+   "text": "But if you put plants in a situation where the light is diffuse and coming from"
+  },
+  {
+   "start": 195.8,
+   "end": 198.9,
+   "text": "all directions, which was one of the follow-on experiments we did for our"
+  },
+  {
+   "start": 198.9,
+   "end": 202.6,
+   "text": "first apex experiment, we found that, oh now, now they don't grow in that same"
+  },
+  {
+   "start": 202.6,
+   "end": 203.7,
+   "text": "direction anymore."
+  },
+  {
+   "start": 203.7,
+   "end": 208.2,
+   "text": "But what we did find is that they're still an inherent capability of how"
+  },
+  {
+   "start": 208.2,
+   "end": 214.5,
+   "text": "roots will grow away from where they germinate to maximize the nutrients"
+  },
+  {
+   "start": 214.5,
+   "end": 217.5,
+   "text": "and things that they derive from the patterns that they grow."
+  },
+  {
+   "start": 217.5,
+   "end": 220.9,
+   "text": "And that's specific and inherent to different genotypes,"
+  },
+  {
+   "start": 220.9,
+   "end": 226.1,
+   "text": "different genetic backgrounds of your parent, of your seeds."
+  },
+  {
+   "start": 226.1,
+   "end": 229.7,
+   "text": "And this has been really key to some of the transcriptome and the genetic"
+  },
+  {
+   "start": 229.7,
+   "end": 235.4,
+   "text": "analyses that have followed on from these macro sort of observations."
+  },
+  {
+   "start": 235.4,
+   "end": 239.8,
+   "text": "When you see that it's not really affecting or it grows kind of in a"
+  },
+  {
+   "start": 239.8,
+   "end": 243.4,
+   "text": "different way, the things that are unexpected, how does that help us here?"
+  },
+  {
+   "start": 243.4,
+   "end": 247.1,
+   "text": "It helps us here in sort of understanding sort of the fundamental"
+  },
+  {
+   "start": 247.1,
+   "end": 251.4,
+   "text": "nature of how plants process signals, for instance."
+  },
+  {
+   "start": 251.4,
+   "end": 256.9,
+   "text": "And so a lot of the perceptions that we have for how plants use gravity and"
+  },
+  {
+   "start": 256.9,
+   "end": 260.2,
+   "text": "how plants use the various kinds of signaling molecules and"
+  },
+  {
+   "start": 260.2,
+   "end": 264.4,
+   "text": "hormones that they normally grow, all those assumptions are made by what"
+  },
+  {
+   "start": 264.4,
+   "end": 266.4,
+   "text": "we've learned in a gravity environment."
+  },
+  {
+   "start": 266.4,
+   "end": 270.1,
+   "text": "When you take that out of the equation, now all of a sudden we're able to"
+  },
+  {
+   "start": 270.1,
+   "end": 271.8,
+   "text": "learn some more of the fundamentals."
+  },
+  {
+   "start": 271.8,
+   "end": 276.5,
+   "text": "And in fact, some of the things that we have seen are counter to what"
+  },
+  {
+   "start": 276.5,
+   "end": 279.7,
+   "text": "theories have been made over the last 100 years."
+  },
+  {
+   "start": 279.7,
+   "end": 284.1,
+   "text": "And so that informs not only us for how to grow plants better on space,"
+  },
+  {
+   "start": 284.1,
+   "end": 288.5,
+   "text": "for the future of agriculture in orbiting environments and things, but"
+  },
+  {
+   "start": 288.5,
+   "end": 292.8,
+   "text": "also informs us on how we can better understand how plants use signals here"
+  },
+  {
+   "start": 292.8,
+   "end": 295.2,
+   "text": "on Earth, especially in adverse environments or"
+  },
+  {
+   "start": 295.2,
+   "end": 300.0,
+   "text": "environments where we have marginal growing conditions or anything along those lines."
+  }
+ ]
+}

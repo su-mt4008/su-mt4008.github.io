@@ -1,0 +1,49 @@
+<svg class="fd" viewBox="0 0 1180 300" role="img" xmlns="http://www.w3.org/2000/svg">
+<title>An LLM is a web API: your code POSTs JSON with the messages and the schema to an address, the service runs the model, and sends back JSON with the answer</title>
+<style>
+.fd text{font-family:var(--font-sans,'IBM Plex Sans',system-ui,sans-serif);fill:var(--c-text,#222);font-size:15px}
+.fd .muted{fill:var(--c-muted,#777);font-size:13px}
+.fd .lg{font-size:19px;font-weight:600}
+.fd .head{fill:var(--c-muted,#777);font-size:12px;font-weight:600;letter-spacing:.07em}
+.fd .mono{font-family:var(--vp-font-family-mono,ui-monospace,monospace);font-size:13px}
+.fd text.hot,.fd .hot text{fill:var(--c-accent,#d6453d)}
+.fd .box{fill:var(--c-tint,#f4f4f4);stroke:var(--c-line,#ddd);stroke-width:1.5}
+.fd .box.hot{stroke:var(--c-accent,#d6453d);stroke-width:2}
+.fd .box.solid{fill:var(--c-text,#222);stroke:none}
+.fd .box.open{fill:none;stroke-dasharray:5 5}
+.fd .solid-text{fill:var(--c-bg,#fff)}
+.fd .edge{stroke:var(--c-faint,#bbb);stroke-width:2;fill:none}
+.fd .edge.hot{stroke:var(--c-accent,#d6453d)}
+.fd .edge.dashed{stroke-dasharray:6 5;stroke:var(--c-muted,#888);stroke-width:1.6}
+.fd .tip{fill:var(--c-faint,#bbb)}
+.fd .tip.hot{fill:var(--c-accent,#d6453d)}
+.fd .bar{fill:var(--c-faint,#bbb)}
+.fd .bar.hot{fill:var(--c-accent,#d6453d)}
+</style>
+<text class="head" x="10" y="22" text-anchor="start">YOUR CODE</text>
+<text class="head" x="450" y="22" text-anchor="start">THE SERVICE (OR OLLAMA ON YOUR LAPTOP)</text>
+<text class="head" x="870" y="22" text-anchor="start">YOUR CODE</text>
+<rect class="box " x="10" y="40" width="360" height="220" rx="6"/>
+<text class="lg" x="190" y="115" text-anchor="middle">POST …/chat/completions</text>
+<text class="muted" x="190" y="135" text-anchor="middle">Authorization: Bearer &lt;key&gt;</text>
+<text class="muted" x="190" y="155" text-anchor="middle">{ model,</text>
+<text class="muted" x="190" y="175" text-anchor="middle">  messages: [system, user],</text>
+<text class="muted" x="190" y="195" text-anchor="middle">  response_format: &lt;schema&gt; }</text>
+<rect class="box hot" x="450" y="90" width="300" height="120" rx="6"/>
+<text class="lg hot" x="600" y="135" text-anchor="middle">The LLM</text>
+<text class="muted" x="600" y="155" text-anchor="middle">runs on their computers</text>
+<text class="muted" x="600" y="175" text-anchor="middle">(or yours)</text>
+<rect class="box " x="830" y="40" width="340" height="220" rx="6"/>
+<text class="lg" x="1000" y="115" text-anchor="middle">200 OK, JSON</text>
+<text class="muted" x="1000" y="135" text-anchor="middle">{ model, created, usage,</text>
+<text class="muted" x="1000" y="155" text-anchor="middle">  choices: [{ message:</text>
+<text class="muted" x="1000" y="175" text-anchor="middle">    { content: &quot;{…}&quot; } }] }</text>
+<text class="muted" x="1000" y="195" text-anchor="middle">saved to data/raw/llm/</text>
+<path class="edge" d="M370,120 L441.0,120.0"/>
+<path class="tip" d="M450.0,120.0 L439.0,114.0 L439.0,126.0 Z"/>
+<text class="muted" x="410" y="110" text-anchor="middle">request</text>
+<path class="edge hot" d="M750,180 L821.0,180.0"/>
+<path class="tip hot" d="M830.0,180.0 L819.0,174.0 L819.0,186.0 Z"/>
+<text class="muted hot" x="790" y="170" text-anchor="middle">response</text>
+<text class="muted" x="10" y="290" text-anchor="start">As in week 5: an address, a key in a header, JSON back, 429 when you are too fast, and every response saved.</text>
+</svg>
