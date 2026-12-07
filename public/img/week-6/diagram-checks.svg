@@ -1,0 +1,55 @@
+<svg class="fd" viewBox="0 0 1180 250" role="img" xmlns="http://www.w3.org/2000/svg">
+<title>Four checks on an LLM&#x27;s answers: validate (form), rerun (stability), compare and read by hand (correctness)</title>
+<style>
+.fd text{font-family:var(--font-sans,'IBM Plex Sans',system-ui,sans-serif);fill:var(--c-text,#222);font-size:15px}
+.fd .muted{fill:var(--c-muted,#777);font-size:13px}
+.fd .lg{font-size:19px;font-weight:600}
+.fd .head{fill:var(--c-muted,#777);font-size:12px;font-weight:600;letter-spacing:.07em}
+.fd .mono{font-family:var(--vp-font-family-mono,ui-monospace,monospace);font-size:13px}
+.fd text.hot,.fd .hot text{fill:var(--c-accent,#d6453d)}
+.fd .box{fill:var(--c-tint,#f4f4f4);stroke:var(--c-line,#ddd);stroke-width:1.5}
+.fd .box.hot{stroke:var(--c-accent,#d6453d);stroke-width:2}
+.fd .box.solid{fill:var(--c-text,#222);stroke:none}
+.fd .box.open{fill:none;stroke-dasharray:5 5}
+.fd .solid-text{fill:var(--c-bg,#fff)}
+.fd .edge{stroke:var(--c-faint,#bbb);stroke-width:2;fill:none}
+.fd .edge.hot{stroke:var(--c-accent,#d6453d)}
+.fd .edge.dashed{stroke-dasharray:6 5;stroke:var(--c-muted,#888);stroke-width:1.6}
+.fd .tip{fill:var(--c-faint,#bbb)}
+.fd .tip.hot{fill:var(--c-accent,#d6453d)}
+.fd .bar{fill:var(--c-faint,#bbb)}
+.fd .bar.hot{fill:var(--c-accent,#d6453d)}
+</style>
+<text class="head" x="145" y="22" text-anchor="middle">FORM</text>
+<rect class="box " x="10" y="36" width="270" height="140" rx="6"/>
+<text class="lg" x="145" y="81" text-anchor="middle">1  Validate</text>
+<text class="muted" x="145" y="101" text-anchor="middle">does every answer</text>
+<text class="muted" x="145" y="121" text-anchor="middle">finish and fit</text>
+<text class="muted" x="145" y="141" text-anchor="middle">the schema?</text>
+<text class="head" x="440" y="22" text-anchor="middle">STABILITY</text>
+<rect class="box " x="305" y="36" width="270" height="140" rx="6"/>
+<text class="lg" x="440" y="81" text-anchor="middle">2  Rerun</text>
+<text class="muted" x="440" y="101" text-anchor="middle">the same texts again:</text>
+<text class="muted" x="440" y="121" text-anchor="middle">do the answers</text>
+<text class="muted" x="440" y="141" text-anchor="middle">stay the same?</text>
+<path class="edge" d="M280,106 L296.0,106.0"/>
+<path class="tip" d="M305.0,106.0 L294.0,100.0 L294.0,112.0 Z"/>
+<text class="head hot" x="735" y="22" text-anchor="middle">CORRECTNESS</text>
+<rect class="box " x="600" y="36" width="270" height="140" rx="6"/>
+<text class="lg" x="735" y="81" text-anchor="middle">3  Compare</text>
+<text class="muted" x="735" y="101" text-anchor="middle">with a column you</text>
+<text class="muted" x="735" y="121" text-anchor="middle">already trust, if</text>
+<text class="muted" x="735" y="141" text-anchor="middle">there is one</text>
+<path class="edge" d="M575,106 L591.0,106.0"/>
+<path class="tip" d="M600.0,106.0 L589.0,100.0 L589.0,112.0 Z"/>
+<text class="head hot" x="1030" y="22" text-anchor="middle">CORRECTNESS</text>
+<rect class="box hot" x="895" y="36" width="270" height="140" rx="6"/>
+<text class="lg hot" x="1030" y="81" text-anchor="middle">4  Read</text>
+<text class="muted" x="1030" y="101" text-anchor="middle">a random sample by</text>
+<text class="muted" x="1030" y="121" text-anchor="middle">hand: how often is</text>
+<text class="muted" x="1030" y="141" text-anchor="middle">the model right?</text>
+<path class="edge" d="M870,106 L886.0,106.0"/>
+<path class="tip" d="M895.0,106.0 L884.0,100.0 L884.0,112.0 Z"/>
+<text class="muted" x="10" y="214" text-anchor="start">Cheap and automatic, but a stable answer can still be wrong</text>
+<text class="muted hot" x="1170" y="214" text-anchor="end">Slow, but it works when no column can tell you what is right</text>
+</svg>

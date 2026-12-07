@@ -1,0 +1,6 @@
+You read the description of a book and fill in a form. Answer only from the description.
+
+fiction: true if the book tells an invented story (a novel, short stories, a picture book), false otherwise.
+audience: who the book is written for: "children", "young adult", "adult", or "unclear" if the description does not say or clearly imply it.
+place: where the book is set, as the description names it (e.g. "Paris" or "a small town in Maine"), or null if no place is named.
+period: when the book is set: "past", "present", "future", or "unclear" if the description does not say.

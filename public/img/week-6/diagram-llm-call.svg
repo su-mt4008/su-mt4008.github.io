@@ -1,0 +1,60 @@
+<svg class="fd" viewBox="0 0 1180 340" role="img" xmlns="http://www.w3.org/2000/svg">
+<title>One call: the instructions and one text go in; the LLM gives a probability for each possible next token; one is drawn; repeated until the answer is done</title>
+<style>
+.fd text{font-family:var(--font-sans,'IBM Plex Sans',system-ui,sans-serif);fill:var(--c-text,#222);font-size:15px}
+.fd .muted{fill:var(--c-muted,#777);font-size:13px}
+.fd .lg{font-size:19px;font-weight:600}
+.fd .head{fill:var(--c-muted,#777);font-size:12px;font-weight:600;letter-spacing:.07em}
+.fd .mono{font-family:var(--vp-font-family-mono,ui-monospace,monospace);font-size:13px}
+.fd text.hot,.fd .hot text{fill:var(--c-accent,#d6453d)}
+.fd .box{fill:var(--c-tint,#f4f4f4);stroke:var(--c-line,#ddd);stroke-width:1.5}
+.fd .box.hot{stroke:var(--c-accent,#d6453d);stroke-width:2}
+.fd .box.solid{fill:var(--c-text,#222);stroke:none}
+.fd .box.open{fill:none;stroke-dasharray:5 5}
+.fd .solid-text{fill:var(--c-bg,#fff)}
+.fd .edge{stroke:var(--c-faint,#bbb);stroke-width:2;fill:none}
+.fd .edge.hot{stroke:var(--c-accent,#d6453d)}
+.fd .edge.dashed{stroke-dasharray:6 5;stroke:var(--c-muted,#888);stroke-width:1.6}
+.fd .tip{fill:var(--c-faint,#bbb)}
+.fd .tip.hot{fill:var(--c-accent,#d6453d)}
+.fd .bar{fill:var(--c-faint,#bbb)}
+.fd .bar.hot{fill:var(--c-accent,#d6453d)}
+</style>
+<text class="head" x="10" y="22" text-anchor="start">YOU SEND</text>
+<text class="head" x="400" y="22" text-anchor="start">THE LLM</text>
+<text class="head" x="720" y="22" text-anchor="start">PROBABILITIES FOR THE NEXT TOKEN (ILLUSTRATION)</text>
+<rect class="box " x="10" y="44" width="330" height="120" rx="6"/>
+<text class="lg" x="175" y="89" text-anchor="middle">System: the instructions</text>
+<text class="muted" x="175" y="109" text-anchor="middle">the same for every book:</text>
+<text class="muted" x="175" y="129" text-anchor="middle">“fill in the form …”</text>
+<rect class="box " x="10" y="184" width="330" height="120" rx="6"/>
+<text class="lg" x="175" y="229" text-anchor="middle">User: one description</text>
+<text class="muted" x="175" y="249" text-anchor="middle">“Set in Victorian London,</text>
+<text class="muted" x="175" y="269" text-anchor="middle">this mystery follows …”</text>
+<rect class="box hot" x="400" y="110" width="250" height="120" rx="6"/>
+<text class="lg hot" x="525" y="155" text-anchor="middle">LLM</text>
+<text class="muted" x="525" y="175" text-anchor="middle">reads all of it, then writes</text>
+<text class="muted" x="525" y="195" text-anchor="middle">the answer token by token</text>
+<path class="edge" d="M340,104 L392.9,144.5"/>
+<path class="tip" d="M400.0,150.0 L394.9,138.5 L387.6,148.1 Z"/>
+<path class="edge" d="M340,244 L393.3,196.0"/>
+<path class="tip" d="M400.0,190.0 L387.8,192.9 L395.8,201.8 Z"/>
+<path class="edge hot" d="M650,170 L701.0,170.0"/>
+<path class="tip hot" d="M710.0,170.0 L699.0,164.0 L699.0,176.0 Z"/>
+<text class="mono" x="720" y="56" text-anchor="start">… &quot;period&quot;: &quot;</text>
+<text class="hot" x="800" y="100" text-anchor="end">past</text>
+<rect class="bar hot" x="812" y="82" width="234" height="26" rx="3"/>
+<text class="muted" x="1054" y="100" text-anchor="start">0.71</text>
+<text x="800" y="146" text-anchor="end">unclear</text>
+<rect class="bar" x="812" y="128" width="56" height="26" rx="3"/>
+<text class="muted" x="876" y="146" text-anchor="start">0.17</text>
+<text x="800" y="192" text-anchor="end">present</text>
+<rect class="bar" x="812" y="174" width="33" height="26" rx="3"/>
+<text class="muted" x="853" y="192" text-anchor="start">0.10</text>
+<text x="800" y="238" text-anchor="end">future</text>
+<rect class="bar" x="812" y="220" width="7" height="26" rx="3"/>
+<text class="muted" x="827" y="238" text-anchor="start">0.02</text>
+<text x="720" y="290" text-anchor="start">One token is drawn, then the next, and so on.</text>
+<text class="hot" x="720" y="312" text-anchor="start">Draw again, and the same text can get</text>
+<text class="hot" x="720" y="332" text-anchor="start">a different answer.</text>
+</svg>

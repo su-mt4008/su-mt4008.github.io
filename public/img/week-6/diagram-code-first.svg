@@ -1,0 +1,77 @@
+<svg class="fd" viewBox="0 0 1180 330" role="img" xmlns="http://www.w3.org/2000/svg">
+<title>The pipeline: code downloads the pages and reads every field it can; the model reads only the free-text description; code checks its answers</title>
+<style>
+.fd text{font-family:var(--font-sans,'IBM Plex Sans',system-ui,sans-serif);fill:var(--c-text,#222);font-size:15px}
+.fd .muted{fill:var(--c-muted,#777);font-size:13px}
+.fd .lg{font-size:19px;font-weight:600}
+.fd .head{fill:var(--c-muted,#777);font-size:12px;font-weight:600;letter-spacing:.07em}
+.fd .mono{font-family:var(--vp-font-family-mono,ui-monospace,monospace);font-size:13px}
+.fd text.hot,.fd .hot text{fill:var(--c-accent,#d6453d)}
+.fd .box{fill:var(--c-tint,#f4f4f4);stroke:var(--c-line,#ddd);stroke-width:1.5}
+.fd .box.hot{stroke:var(--c-accent,#d6453d);stroke-width:2}
+.fd .box.solid{fill:var(--c-text,#222);stroke:none}
+.fd .box.open{fill:none;stroke-dasharray:5 5}
+.fd .solid-text{fill:var(--c-bg,#fff)}
+.fd .edge{stroke:var(--c-faint,#bbb);stroke-width:2;fill:none}
+.fd .edge.hot{stroke:var(--c-accent,#d6453d)}
+.fd .edge.dashed{stroke-dasharray:6 5;stroke:var(--c-muted,#888);stroke-width:1.6}
+.fd .tip{fill:var(--c-faint,#bbb)}
+.fd .tip.hot{fill:var(--c-accent,#d6453d)}
+.fd .bar{fill:var(--c-faint,#bbb)}
+.fd .bar.hot{fill:var(--c-accent,#d6453d)}
+</style>
+<text class="head" x="10" y="22" text-anchor="start">CODE: EXACT, FAST, FREE, THE SAME EVERY RUN</text>
+<text class="head hot" x="705" y="22" text-anchor="start">LLM</text>
+<text class="head" x="895" y="22" text-anchor="start">CODE AGAIN</text>
+<rect class="box " x="10" y="48" width="150" height="120" rx="6"/>
+<text class="lg" x="85" y="93" text-anchor="middle">Catalogue pages</text>
+<text class="muted" x="85" y="113" text-anchor="middle">requests / httr2</text>
+<text class="muted" x="85" y="133" text-anchor="middle">2 pages</text>
+<rect class="box " x="190" y="48" width="150" height="120" rx="6"/>
+<text class="lg" x="265" y="93" text-anchor="middle">Book pages</text>
+<text class="muted" x="265" y="113" text-anchor="middle">follow the links</text>
+<text class="muted" x="265" y="133" text-anchor="middle">40 pages, saved</text>
+<rect class="box " x="370" y="48" width="150" height="120" rx="6"/>
+<text class="lg" x="445" y="83" text-anchor="middle">Read the fields</text>
+<text class="muted" x="445" y="103" text-anchor="middle">HTML selectors</text>
+<text class="muted" x="445" y="123" text-anchor="middle">title, price, stars,</text>
+<text class="muted" x="445" y="143" text-anchor="middle">category</text>
+<rect class="box " x="550" y="48" width="150" height="120" rx="6"/>
+<text class="lg" x="625" y="93" text-anchor="middle">Description</text>
+<text class="muted" x="625" y="113" text-anchor="middle">one paragraph</text>
+<text class="muted" x="625" y="133" text-anchor="middle">of free text</text>
+<rect class="box hot" x="730" y="48" width="150" height="120" rx="6"/>
+<text class="lg hot" x="805" y="83" text-anchor="middle">Read the text</text>
+<text class="muted" x="805" y="103" text-anchor="middle">a language model</text>
+<text class="muted" x="805" y="123" text-anchor="middle">fiction, audience,</text>
+<text class="muted" x="805" y="143" text-anchor="middle">place, period</text>
+<rect class="box " x="910" y="48" width="150" height="120" rx="6"/>
+<text class="lg" x="985" y="83" text-anchor="middle">Check</text>
+<text class="muted" x="985" y="103" text-anchor="middle">fits the schema?</text>
+<text class="muted" x="985" y="123" text-anchor="middle">rerun, read a</text>
+<text class="muted" x="985" y="143" text-anchor="middle">sample by hand</text>
+<path class="edge" d="M160,108.0 L181.0,108.0"/>
+<path class="tip" d="M190.0,108.0 L179.0,102.0 L179.0,114.0 Z"/>
+<path class="edge" d="M340,108.0 L361.0,108.0"/>
+<path class="tip" d="M370.0,108.0 L359.0,102.0 L359.0,114.0 Z"/>
+<path class="edge" d="M520,108.0 L541.0,108.0"/>
+<path class="tip" d="M550.0,108.0 L539.0,102.0 L539.0,114.0 Z"/>
+<path class="edge hot" d="M700,108.0 L721.0,108.0"/>
+<path class="tip hot" d="M730.0,108.0 L719.0,102.0 L719.0,114.0 Z"/>
+<path class="edge" d="M880,108.0 L901.0,108.0"/>
+<path class="tip" d="M910.0,108.0 L899.0,102.0 L899.0,114.0 Z"/>
+<rect class="box solid" x="1080" y="48" width="90" height="120" rx="6"/>
+<text class="solid-text" x="1125" y="93" text-anchor="middle">One</text>
+<text class="solid-text" x="1125" y="113" text-anchor="middle">table</text>
+<text class="solid-text" x="1125" y="133" text-anchor="middle">40 rows</text>
+<path class="edge" d="M1060,108.0 L1071.0,108.0"/>
+<path class="tip" d="M1080.0,108.0 L1069.0,102.0 L1069.0,114.0 Z"/>
+<rect class="box open" x="0" y="34" width="710" height="148" rx="10"/>
+<text class="muted" x="355" y="230" text-anchor="middle">Everything with a fixed place on the page: no LLM needed.</text>
+<text class="muted hot" x="805" y="230" text-anchor="middle">Only the meaning</text>
+<text class="muted hot" x="805" y="248" text-anchor="middle">of free text.</text>
+<text class="muted" x="985" y="230" text-anchor="middle">The LLM&#x27;s answers</text>
+<text class="muted" x="985" y="248" text-anchor="middle">are data to check.</text>
+<line x1="10" y1="285" x2="1170" y2="285" class="edge"/>
+<text class="muted" x="10" y="312" text-anchor="start">Ask for each column: can code read it from where it is on the page, or with a pattern (week 4)? Then use code. Only if it takes reading, use the model.</text>
+</svg>

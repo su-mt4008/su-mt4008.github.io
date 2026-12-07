@@ -1,0 +1,71 @@
+[00:00] As we prepare to travel farther into deep space, it's vital that crews can grow their own food
+[00:10] and vegetation, much like depicted in the movie The Martian.
+[00:14] Lori Megs at NASA's Marshall Space Flight Center had spoke with some investigators
+[00:19] who have learned a great deal about that with the Space Station's advanced plant experiment,
+[00:23] which could help us on that journey to Mars.
+[00:26] Fundamentally, we're really interested in what are the adaptive processes when we take
+[00:31] you or a plant or an animal off from the surface of the earth and put it in a place where no
+[00:38] terrestrial organism has ever been before.
+[00:42] The APEX series of experiments actually started out in one facility called the Advanced
+[00:47] Biological Research System.
+[00:50] Currently APEX is running in something called the VPS, the vegetable production system, also
+[00:57] called VEGY on orbit.
+[01:00] So it is not a series of experiments, nor has ours been a dedicated facility experiment,
+[01:07] rather it's a concept.
+[01:11] And on the International Space Station, in addition to using sort of the growth facility,
+[01:17] we also use other facilities such as the light microscopy module to look at our biology, to
+[01:24] look at our plants as they are living and adapting to and customizing to living in space.
+[01:31] So we send seedlings?
+[01:33] Yeah, we've done it a couple of ways, but the easiest way, the most effective way to
+[01:40] do plant growth on the International Space Station is quite naturally to send seeds.
+[01:46] Seeds are the dormant life storage form of plants.
+[01:51] Seeds are remarkable.
+[01:52] You can freeze them, you can put them in the dark, you can put them away in a refrigerator
+[01:58] for a while and when you need them to start growing, you bring them out, you warm them
+[02:02] up, you turn on the lights and plants will start growing.
+[02:07] So we talked about why we send seeds to space and why we study plant growth,
+[02:14] but what have we learned?
+[02:15] Well, we learned a lot of things.
+[02:17] One of the things that we found is when we use these dormant plants, the seeds, and we
+[02:22] send them to the space station, they have not yet had any influence in how they grow
+[02:28] and how they respond to their environment until they get germinated on the space station.
+[02:32] And so what we found is that they respond in ways that are totally unexpected from
+[02:38] what we anticipated from on Earth.
+[02:40] We think about, for instance, one of the first things we thought that when you
+[02:44] don't have any gravity, the roots are going to grow in all sorts of different
+[02:47] directions, but in fact that they don't.
+[02:49] And so one of the things that we found is that on the space station, when you
+[02:52] don't have any gravity to act as your primary cue for which way you grow as a
+[02:56] root, you use light as an alternative.
+[02:59] But how you use light is very important.
+[03:02] We find that if you have this nice gradient of light where the plant can
+[03:06] use this as a, it's higher here, it's lower here, they know to grow in
+[03:09] this direction, that works.
+[03:12] But if you put plants in a situation where the light is diffuse and coming from
+[03:15] all directions, which was one of the follow-on experiments we did for our
+[03:18] first apex experiment, we found that, oh now, now they don't grow in that same
+[03:22] direction anymore.
+[03:23] But what we did find is that they're still an inherent capability of how
+[03:28] roots will grow away from where they germinate to maximize the nutrients
+[03:34] and things that they derive from the patterns that they grow.
+[03:37] And that's specific and inherent to different genotypes,
+[03:40] different genetic backgrounds of your parent, of your seeds.
+[03:46] And this has been really key to some of the transcriptome and the genetic
+[03:49] analyses that have followed on from these macro sort of observations.
+[03:55] When you see that it's not really affecting or it grows kind of in a
+[03:59] different way, the things that are unexpected, how does that help us here?
+[04:03] It helps us here in sort of understanding sort of the fundamental
+[04:07] nature of how plants process signals, for instance.
+[04:11] And so a lot of the perceptions that we have for how plants use gravity and
+[04:16] how plants use the various kinds of signaling molecules and
+[04:20] hormones that they normally grow, all those assumptions are made by what
+[04:24] we've learned in a gravity environment.
+[04:26] When you take that out of the equation, now all of a sudden we're able to
+[04:30] learn some more of the fundamentals.
+[04:31] And in fact, some of the things that we have seen are counter to what
+[04:36] theories have been made over the last 100 years.
+[04:39] And so that informs not only us for how to grow plants better on space,
+[04:44] for the future of agriculture in orbiting environments and things, but
+[04:48] also informs us on how we can better understand how plants use signals here
+[04:52] on Earth, especially in adverse environments or
+[04:55] environments where we have marginal growing conditions or anything along those lines.

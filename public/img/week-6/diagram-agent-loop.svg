@@ -1,0 +1,57 @@
+<svg class="fd" viewBox="0 0 1180 440" role="img" xmlns="http://www.w3.org/2000/svg">
+<title>The agentic loop (ReAct: reason, act, observe): the LLM either answers or asks for a tool; your code runs the tool and adds the result to the conversation; repeat, at most a fixed number of rounds</title>
+<style>
+.fd text{font-family:var(--font-sans,'IBM Plex Sans',system-ui,sans-serif);fill:var(--c-text,#222);font-size:15px}
+.fd .muted{fill:var(--c-muted,#777);font-size:13px}
+.fd .lg{font-size:19px;font-weight:600}
+.fd .head{fill:var(--c-muted,#777);font-size:12px;font-weight:600;letter-spacing:.07em}
+.fd .mono{font-family:var(--vp-font-family-mono,ui-monospace,monospace);font-size:13px}
+.fd text.hot,.fd .hot text{fill:var(--c-accent,#d6453d)}
+.fd .box{fill:var(--c-tint,#f4f4f4);stroke:var(--c-line,#ddd);stroke-width:1.5}
+.fd .box.hot{stroke:var(--c-accent,#d6453d);stroke-width:2}
+.fd .box.solid{fill:var(--c-text,#222);stroke:none}
+.fd .box.open{fill:none;stroke-dasharray:5 5}
+.fd .solid-text{fill:var(--c-bg,#fff)}
+.fd .edge{stroke:var(--c-faint,#bbb);stroke-width:2;fill:none}
+.fd .edge.hot{stroke:var(--c-accent,#d6453d)}
+.fd .edge.dashed{stroke-dasharray:6 5;stroke:var(--c-muted,#888);stroke-width:1.6}
+.fd .tip{fill:var(--c-faint,#bbb)}
+.fd .tip.hot{fill:var(--c-accent,#d6453d)}
+.fd .bar{fill:var(--c-faint,#bbb)}
+.fd .bar.hot{fill:var(--c-accent,#d6453d)}
+</style>
+<rect class="box " x="10" y="190" width="170" height="100" rx="6"/>
+<text class="lg" x="95" y="225" text-anchor="middle">Task</text>
+<text class="muted" x="95" y="245" text-anchor="middle">“find the cheapest</text>
+<text class="muted" x="95" y="265" text-anchor="middle">Travel book …”</text>
+<rect class="box hot" x="260" y="190" width="220" height="100" rx="6"/>
+<text class="lg hot" x="370" y="225" text-anchor="middle">Reason</text>
+<text class="muted" x="370" y="245" text-anchor="middle">the LLM reads the</text>
+<text class="muted" x="370" y="265" text-anchor="middle">conversation, decides</text>
+<rect class="box " x="560" y="190" width="200" height="100" rx="6"/>
+<text class="lg" x="660" y="235" text-anchor="middle">Asks for a tool?</text>
+<text class="muted" x="660" y="255" text-anchor="middle">or writes an answer</text>
+<rect class="box " x="860" y="80" width="300" height="100" rx="6"/>
+<text class="lg" x="1010" y="115" text-anchor="middle">Act</text>
+<text class="muted" x="1010" y="135" text-anchor="middle">your code runs the tool:</text>
+<text class="muted" x="1010" y="155" text-anchor="middle">fetch_page(url)</text>
+<rect class="box solid" x="860" y="310" width="300" height="100" rx="6"/>
+<text class="solid-text" x="1010" y="355" text-anchor="middle">Answer</text>
+<text class="solid-text" x="1010" y="375" text-anchor="middle">the loop stops</text>
+<path class="edge" d="M180,240 L251.0,240.0"/>
+<path class="tip" d="M260.0,240.0 L249.0,234.0 L249.0,246.0 Z"/>
+<path class="edge" d="M480,240 L551.0,240.0"/>
+<path class="tip" d="M560.0,240.0 L549.0,234.0 L549.0,246.0 Z"/>
+<path class="edge hot" d="M760,215 L810,215 L810,130 L851.0,130.0"/>
+<path class="tip hot" d="M860.0,130.0 L849.0,124.0 L849.0,136.0 Z"/>
+<text class="muted hot" x="818" y="205" text-anchor="start">tool call</text>
+<path class="edge" d="M760,265 L810,265 L810,360 L851.0,360.0"/>
+<path class="tip" d="M860.0,360.0 L849.0,354.0 L849.0,366.0 Z"/>
+<text class="muted" x="818" y="290" text-anchor="start">no tool call</text>
+<path class="edge hot" d="M1010,80 L1010,30 L370,30 L370.0,181.0"/>
+<path class="tip hot" d="M370.0,190.0 L376.0,179.0 L364.0,179.0 Z"/>
+<text class="hot" x="690" y="22" text-anchor="middle">Observe: the result is added to the conversation, and round again</text>
+<text class="head" x="260" y="350" text-anchor="start">GUARDRAILS</text>
+<text class="muted" x="260" y="374" text-anchor="start">at most 8 rounds · tools that only read</text>
+<text class="muted" x="260" y="394" text-anchor="start">one site only · every step saved to a file</text>
+</svg>

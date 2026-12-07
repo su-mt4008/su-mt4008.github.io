@@ -1,0 +1,67 @@
+<svg class="fd" viewBox="0 0 1180 330" role="img" xmlns="http://www.w3.org/2000/svg">
+<title>Structured output: a description and a schema go in; JSON that fits the schema comes out, and becomes one row of the table; the schema fixes the form, not the truth</title>
+<style>
+.fd text{font-family:var(--font-sans,'IBM Plex Sans',system-ui,sans-serif);fill:var(--c-text,#222);font-size:15px}
+.fd .muted{fill:var(--c-muted,#777);font-size:13px}
+.fd .lg{font-size:19px;font-weight:600}
+.fd .head{fill:var(--c-muted,#777);font-size:12px;font-weight:600;letter-spacing:.07em}
+.fd .mono{font-family:var(--vp-font-family-mono,ui-monospace,monospace);font-size:13px}
+.fd text.hot,.fd .hot text{fill:var(--c-accent,#d6453d)}
+.fd .box{fill:var(--c-tint,#f4f4f4);stroke:var(--c-line,#ddd);stroke-width:1.5}
+.fd .box.hot{stroke:var(--c-accent,#d6453d);stroke-width:2}
+.fd .box.solid{fill:var(--c-text,#222);stroke:none}
+.fd .box.open{fill:none;stroke-dasharray:5 5}
+.fd .solid-text{fill:var(--c-bg,#fff)}
+.fd .edge{stroke:var(--c-faint,#bbb);stroke-width:2;fill:none}
+.fd .edge.hot{stroke:var(--c-accent,#d6453d)}
+.fd .edge.dashed{stroke-dasharray:6 5;stroke:var(--c-muted,#888);stroke-width:1.6}
+.fd .tip{fill:var(--c-faint,#bbb)}
+.fd .tip.hot{fill:var(--c-accent,#d6453d)}
+.fd .bar{fill:var(--c-faint,#bbb)}
+.fd .bar.hot{fill:var(--c-accent,#d6453d)}
+</style>
+<text class="head" x="10" y="22" text-anchor="start">FREE TEXT</text>
+<text class="head hot" x="290" y="22" text-anchor="start">THE LLM, WITH A SCHEMA</text>
+<text class="head" x="560" y="22" text-anchor="start">JSON THAT FITS THE SCHEMA</text>
+<text class="head" x="850" y="22" text-anchor="start">ONE ROW OF THE TABLE</text>
+<rect class="box " x="10" y="40" width="230" height="170" rx="6"/>
+<text class="lg" x="125" y="100" text-anchor="middle">Description</text>
+<text class="muted" x="125" y="120" text-anchor="middle">“Nan King, an oyster girl,</text>
+<text class="muted" x="125" y="140" text-anchor="middle">is captivated by … Kitty</text>
+<text class="muted" x="125" y="160" text-anchor="middle">Butler … in Canterbury.”</text>
+<rect class="box hot" x="290" y="40" width="220" height="170" rx="6"/>
+<text class="lg hot" x="400" y="90" text-anchor="middle">The form</text>
+<text class="muted" x="400" y="110" text-anchor="middle">fiction: true / false</text>
+<text class="muted" x="400" y="130" text-anchor="middle">audience: one of 4</text>
+<text class="muted" x="400" y="150" text-anchor="middle">place: text or null</text>
+<text class="muted" x="400" y="170" text-anchor="middle">period: one of 4</text>
+<rect class="box" x="560" y="40" width="240" height="170" rx="6"/>
+<text class="mono" x="580" y="72" xml:space="preserve">{</text>
+<text class="mono" x="580" y="96" xml:space="preserve">  &quot;fiction&quot;: true,</text>
+<text class="mono" x="580" y="120" xml:space="preserve">  &quot;audience&quot;: &quot;adult&quot;,</text>
+<text class="mono" x="580" y="144" xml:space="preserve">  &quot;place&quot;: &quot;Canterbury&quot;,</text>
+<text class="mono" x="580" y="168" xml:space="preserve">  &quot;period&quot;: &quot;past&quot;</text>
+<text class="mono" x="580" y="192" xml:space="preserve">}</text>
+<rect class="box" x="850" y="40" width="320" height="170" rx="6"/>
+<text class="muted" x="870" y="108" text-anchor="start">fiction</text>
+<text x="870" y="144" text-anchor="start">TRUE</text>
+<text class="muted" x="945" y="108" text-anchor="start">audience</text>
+<text x="945" y="144" text-anchor="start">adult</text>
+<text class="muted" x="1030" y="108" text-anchor="start">place</text>
+<text x="1030" y="144" text-anchor="start">Canterbury</text>
+<text class="muted" x="1120" y="108" text-anchor="start">period</text>
+<text x="1120" y="144" text-anchor="start">past</text>
+<line x1="862" y1="120" x2="1158" y2="120" class="edge"/>
+<path class="edge" d="M240,125 L281.0,125.0"/>
+<path class="tip" d="M290.0,125.0 L279.0,119.0 L279.0,131.0 Z"/>
+<path class="edge hot" d="M510,125 L551.0,125.0"/>
+<path class="tip hot" d="M560.0,125.0 L549.0,119.0 L549.0,131.0 Z"/>
+<path class="edge" d="M800,125 L841.0,125.0"/>
+<path class="tip" d="M850.0,125.0 L839.0,119.0 L839.0,131.0 Z"/>
+<text class="head" x="290" y="250" text-anchor="start">THE SCHEMA FIXES</text>
+<text class="muted" x="290" y="274" text-anchor="start">the fields, their types and the allowed values:</text>
+<text class="muted" x="290" y="294" text-anchor="start">every answer can be read by code and counted.</text>
+<text class="head hot" x="760" y="250" text-anchor="start">IT DOES NOT FIX</text>
+<text class="muted hot" x="760" y="274" text-anchor="start">whether the values are right:</text>
+<text class="muted hot" x="760" y="294" text-anchor="start">that still needs checking.</text>
+</svg>

@@ -17,7 +17,7 @@ const topics = [
   { title: 'Combining Data: Joins and Databases', hw: 'HW4' },
   // TODO(owner): guest lecture in HT26? Add it as `note`.
   { title: 'Data from the Web', hw: 'HW5' },
-  { title: 'Text as Data: Extracting Structure with LLMs' },
+  { title: 'Text as Data: An Introduction to LLMs for Data Collection', note: 'optional, recommended' },
 ]
 
 const assignmentNames = ['Your first reproducible report', 'Tables and plots', 'Cleaning and exploring messy data', 'Joins and SQL', 'Data from the Web']

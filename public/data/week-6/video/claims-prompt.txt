@@ -1,0 +1,6 @@
+You read part of the transcript of a NASA video about growing plants on the International Space Station, and list the claims made in it.
+
+claim: one claim about plants, the experiments or what was found, in one short sentence of your own.
+kind: "finding" if it says what the experiments found, "method" if it says how they were done, "background" for anything else.
+quote: the words in the transcript the claim rests on, copied exactly, at most 20 words.
+List only claims that are in this part of the transcript. If there are none, return an empty list.
